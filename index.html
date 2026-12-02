@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Manual interactivo de Primeros Auxilios y Actuación ante Emergencias - 1.º CFGS DAW, IES Mar de Alborán.">
+    <title>Manual de Primeros Auxilios | 1.º DAW - IES Mar de Alborán</title>
+
+    <!-- Tipografías del manual original: Playfair Display y Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Enlace de accesibilidad para saltar directamente al contenido principal -->
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- =====================================================================
+       BARRA DE NAVEGACIÓN FIJA SUPERIOR + MENÚ HAMBURGUESA SIN JS
+       ===================================================================== -->
+    <header class="navbar" id="inicio">
+        <div class="container navbar__inner">
+            <a href="#inicio" class="brand" aria-label="Inicio - Manual de Primeros Auxilios">
+                <span class="brand__icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                        <rect x="2" y="2" width="28" height="28" rx="7" fill="#DC2626" />
+                        <path d="M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5V8z" fill="#FFFFFF" />
+                    </svg>
+                </span>
+                <span class="brand__text">
+                    <strong>Primeros Auxilios</strong>
+                    <small>Guía Práctica · IPE I</small>
+                </span>
+            </a>
+
+            <!-- Control puro CSS para el menú hamburguesa móvil -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir o cerrar menú de navegación">
+            <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-menu" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#marco-legal">1. Marco Legal</a></li>
+                    <li><a href="#pas">2. Sistema PAS</a></li>
+                    <li><a href="#triage">3. Triaje</a></li>
+                    <li><a href="#svb-rcp">4. SVB y RCP</a></li>
+                    <li><a href="#otras-emergencias">5. Urgencias y DAW</a></li>
+                    <li><a href="#emergencias-generales">6. Emergencias</a></li>
+                    <li><a href="#guia-rapida">7. Guía Rápida</a></li>
+                    <li><a href="#bibliografia">8. Fuentes</a></li>
+                </ul>
+                <a href="tel:112" class="btn-112-nav" aria-label="Llamar al teléfono de emergencias 112">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z" />
+                    </svg>
+                    <span>112</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+       SECCIÓN HERO / PORTADA PRINCIPAL
+       ===================================================================== -->
+    <section class="hero" aria-labelledby="hero-titulo">
+        <div class="container hero__grid">
+            <div class="hero__content">
+                <div class="badge-group">
+                    <span class="badge badge--blue">1.º CFGS DAW</span>
+                    <span class="badge badge--green">IES Mar de Alborán</span>
+                    <span class="badge badge--yellow">Protocolos ERC 2025</span>
+                </div>
+                <h1 id="hero-titulo" class="hero__title">Manual de Primeros Auxilios</h1>
+                <p class="hero__subtitle"><em>Aprender a actuar puede salvar vidas.</em></p>
+                <p class="hero__desc">
+                    Guía visual e interactiva de actuación inmediata ante urgencias sanitarias, soporte vital básico,
+                    clasificación de heridos y prevención de riesgos laborales en entornos educativos e informáticos.
+                </p>
+                <div class="hero__actions">
+                    <a href="#marco-legal" class="btn btn--primary">
+                        <span>Consultar el Manual</span>
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2.2" aria-hidden="true">
+                            <path d="M5 12h14M13 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#guia-rapida" class="btn btn--emergency">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2.2" aria-hidden="true">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                        </svg>
+                        <span>Protocolos de Emergencia</span>
+                    </a>
+                    <a href="descargas/Proyecto_Primeros_Auxilios_PGM_VDL.zip"
+                        download="Proyecto_Primeros_Auxilios_PGM_VDL.zip" class="btn btn--download">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2.2" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" />
+                        </svg>
+                        <span>Descargar Proyecto (.ZIP + PDF)</span>
+                    </a>
+                    <a href="https://github.com/guti53/Manual-IPE-PGM-x-VDL" target="_blank"
+                        rel="noopener noreferrer" class="btn btn--github">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                        </svg>
+                        <span>Repositorio en GitHub</span>
+                    </a>
+                </div>
+                <div class="hero__meta">
+                    <span><strong>Autores:</strong> Pablo Gutiérrez Moreno &amp; Víctor Delaune López</span>
+                    <span><strong>Profesor:</strong> José Jaime Artillo Fernández</span>
+                </div>
+            </div>
+
+            <!-- Ilustración vectorial sanitaria de portada -->
+            <div class="hero__visual">
+                <div class="hero-card-visual">
+                    <svg viewBox="0 0 420 340" class="hero-svg" role="img"
+                        aria-label="Ilustración sanitaria de botiquín de emergencias, pulso vital y actuación rápida">
+                        <defs>
+                            <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#1E293B" />
+                                <stop offset="100%" stop-color="#0F172A" />
+                            </linearGradient>
+                            <linearGradient id="kitGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#EF4444" />
+                                <stop offset="100%" stop-color="#B91C1C" />
+                            </linearGradient>
+                        </defs>
+                        <rect x="10" y="10" width="400" height="320" rx="24" fill="url(#bgGrad)" stroke="#334155"
+                            stroke-width="2" />
+                        <!-- Línea de electrocardiograma -->
+                        <path d="M35 90 H115 L130 55 L148 130 L165 40 L182 110 L195 90 H385" fill="none"
+                            stroke="#22C55E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="385" cy="90" r="5" fill="#22C55E" />
+                        <!-- Maletín de primeros auxilios -->
+                        <path d="M165 135 V120 C165 112 172 106 180 106 H240 C248 106 255 112 255 120 V135" fill="none"
+                            stroke="#94A3B8" stroke-width="8" stroke-linecap="round" />
+                        <rect x="115" y="135" width="190" height="135" rx="20" fill="url(#kitGrad)" />
+                        <rect x="115" y="135" width="190" height="22" rx="10" fill="#991B1B" opacity="0.45" />
+                        <circle cx="210" cy="205" r="44" fill="#FFFFFF" />
+                        <path d="M201 182 H219 V196 H233 V214 H219 V228 H201 V214 H187 V196 H201 Z" fill="#DC2626" />
+                        <!-- Etiquetas flotantes -->
+                        <rect x="32" y="235" width="112" height="38" rx="10" fill="#2563EB" />
+                        <text x="88" y="259" text-anchor="middle" fill="#FFFFFF"
+                            font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">PAS ·
+                            112</text>
+                        <rect x="276" y="235" width="112" height="38" rx="10" fill="#16A34A" />
+                        <text x="332" y="259" text-anchor="middle" fill="#FFFFFF"
+                            font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">SVB ·
+                            DEA</text>
+                        <text x="210" y="305" text-anchor="middle" fill="#CBD5E1"
+                            font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="12">Asistencia
+                            Inmediata · Limitada · Temporal</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+       CONTENIDO PRINCIPAL
+       ===================================================================== -->
+    <main id="contenido-principal">
+
+        <!-- -------------------------------------------------------------------
+         SECCIÓN 1: INTRODUCCIÓN Y MARCO LEGAL
+         ------------------------------------------------------------------- -->
+        <section id="marco-legal" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag--blue">Sección 01</span>
+                    <h2>Introducción y Marco Legal</h2>
+                    <p>Fundamentos de la asistencia inicial en el entorno educativo y laboral, y responsabilidad
+                        jurídica ante una emergencia.</p>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Tarjeta 1.1: Concepto y principios -->
+                    <article class="card card--border-blue">
+                        <div class="card__icon icon--blue" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                <path d="M12 8v8M8 12h8" />
+                            </svg>
+                        </div>
+                        <h3>1.1. Concepto e importancia en el ámbito laboral y educativo</h3>
+                        <p>
+                            Los <strong>primeros auxilios</strong> son el conjunto de actuaciones y técnicas básicas que
+                            se prestan de manera inicial a una persona que ha sufrido un accidente o una enfermedad
+                            repentina, en el mismo lugar de los hechos y hasta la llegada de los servicios médicos
+                            especializados.
+                        </p>
+                        <p>
+                            Tanto en las empresas como en los centros educativos (talleres, laboratorios o aulas
+                            técnicas de informática), una intervención rápida resulta decisiva para <strong>salvar
+                                vidas</strong>, evitar que las lesiones empeoren y favorecer la recuperación. Toda
+                            asistencia debe cumplir tres principios:
+                        </p>
+                        <ul class="styled-list">
+                            <li><strong>Inmediata:</strong> actuar con la máxima rapidez posible, pues los primeros
+                                minutos son vitales.</li>
+                            <li><strong>Limitada:</strong> aplicar solo las técnicas que se dominen con seguridad,
+                                evitando improvisar ("es preferible no hacer nada que hacerlo mal").</li>
+                            <li><strong>Temporal:</strong> atención provisional mientras llegan los servicios sanitarios
+                                de urgencia.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Tarjeta 1.2: Aspectos éticos y Art. 195 Código Penal -->
+                    <article class="card card--border-red">
+                        <div class="card__icon icon--red" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 3v18M3 7h18M5 7l-2 6h4l-2-6zM19 7l-2 6h4l-2-6z" />
+                            </svg>
+                        </div>
+                        <h3>1.2. Aspectos éticos y legales: Omisión del deber de socorro</h3>
+                        <p>
+                            Además de una obligación ética y de solidaridad humana, prestar auxilio es un <strong>deber
+                                legal</strong>. El <strong>artículo 195 del Código Penal español</strong> tipifica como
+                            delito la omisión del deber de socorro cuando se puede ayudar sin riesgo propio ni de
+                            terceros:
+                        </p>
+                        <div class="legal-boxes">
+                            <div class="legal-item">
+                                <span class="legal-badge bg-yellow">Omisión simple</span>
+                                <p>No socorrer a una persona desamparada y en peligro manifiesto y grave (o no pedir
+                                    auxilio urgente si no se puede intervenir): <strong>multa de 3 a 12 meses</strong>
+                                    (cuota diaria de 2 € a 400 €).</p>
+                            </div>
+                            <div class="legal-item">
+                                <span class="legal-badge bg-blue">Accidente fortuito</span>
+                                <p>Si la víctima lo es por un accidente ocasionado fortuitamente por quien omite el
+                                    auxilio: <strong>prisión de 6 a 18 meses y multa de 6 a 12 meses</strong>.</p>
+                            </div>
+                            <div class="legal-item">
+                                <span class="legal-badge bg-red">Accidente imprudente</span>
+                                <p>Si el accidente se debe a imprudencia de quien niega el auxilio: <strong>prisión de 6
+                                        meses a 4 años y multa de 6 a 24 meses</strong>.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+         SECCIÓN 2: PRINCIPIOS GENERALES DE ACTUACIÓN (SISTEMA PAS)
+         ------------------------------------------------------------------- -->
+        <section id="pas" class="section section--alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag--green">Sección 02</span>
+                    <h2>Principios Generales de Actuación (Sistema PAS)</h2>
+                    <p>Secuencia obligatoria de intervención ante cualquier accidente para garantizar la seguridad del
+                        socorrista y la víctima.</p>
+                </div>
+
+                <!-- Tres tarjetas grandes diferenciadas por color e icono -->
+                <div class="pas-grid">
+                    <!-- P: PROTEGER -->
+                    <article class="pas-card pas-card--green">
+                        <div class="pas-card__top">
+                            <span class="pas-letter">P</span>
+                            <div class="pas-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                                    stroke-width="2.2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    <path d="M9 12l2 2 4-4" />
+                                </svg>
+                            </div>
+                        </div>
+                        <h3>1. PROTEGER</h3>
+                        <p class="pas-lead">Asegurar la escena antes de acercarse.</p>
+                        <p>
+                            Comprobar que tanto el accidentado como el socorrista están fuera de peligro. Nunca
+                            intervenir si persiste un riesgo activo: desconectar la corriente eléctrica en el cuadro
+                            general, señalizar un accidente o ventilar y usar protección ante humos o químicos.
+                        </p>
+                    </article>
+
+                    <!-- A: AVISAR -->
+                    <article class="pas-card pas-card--yellow">
+                        <div class="pas-card__top">
+                            <span class="pas-letter">A</span>
+                            <div class="pas-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                                    stroke-width="2.2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <h3>2. AVISAR</h3>
+                        <p class="pas-lead">Activar rápidamente al 112 y al centro.</p>
+                        <p>
+                            Llamar de inmediato al teléfono único de emergencias <strong>112</strong> (en modo manos
+                            libres) y alertar a los responsables o equipos de emergencia de la empresa o instituto. Una
+                            vez dado el aviso, atendemos al herido hasta que lleguen los sanitarios.
+                        </p>
+                    </article>
+
+                    <!-- S: SOCORRER -->
+                    <article class="pas-card pas-card--blue">
+                        <div class="pas-card__top">
+                            <span class="pas-letter">S</span>
+                            <div class="pas-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+                                    stroke-width="2.2">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <h3>3. SOCORRER</h3>
+                        <p class="pas-lead">Evaluar signos vitales y actuar con calma.</p>
+                        <p>
+                            Realizar la evaluación inicial de la víctima para detectar riesgos vitales inmediatos
+                            (consciencia, respiración y hemorragias graves) y aplicar únicamente las técnicas de
+                            primeros auxilios que se sepan ejecutar correctamente.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Detalle técnico: Valoración primaria/secundaria, 112, autoprotección y pánico -->
+                <div class="grid-2 mt-lg">
+                    <article class="card">
+                        <h3>Evaluación inicial: Valoración Primaria y Secundaria</h3>
+                        <div class="eval-block">
+                            <h4>1. Valoración Primaria (Detección de riesgo vital)</h4>
+                            <ol class="numbered-list">
+                                <li><strong>Comprobación de consciencia:</strong> arrodillarse junto a la víctima,
+                                    sacudir suavemente sus hombros y preguntarle en voz alta si se encuentra bien.</li>
+                                <li><strong>Apertura de vía aérea y respiración:</strong> si no responde, realizar la
+                                    maniobra frente-mentón (salvo sospecha de lesión cervical) y aplicar <em>"ver, oír,
+                                        sentir"</em> durante <strong>no más de 10 segundos</strong>.</li>
+                                <li><strong>Circulación y hemorragias graves:</strong> verificar signos de circulación y
+                                    controlar de inmediato cualquier sangrado abundante.</li>
+                            </ol>
+                        </div>
+                        <div class="eval-block mt-sm">
+                            <h4>2. Valoración Secundaria (Una vez aseguradas constantes vitales)</h4>
+                            <p>
+                                Exploración ordenada de cabeza a pies para localizar lesiones no vitales (fracturas,
+                                contusiones, heridas menores, quemaduras) e interrogar a la víctima consciente sobre
+                                síntomas, alergias o medicación.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Comunicación con el 112, Autoprotección y Gestión del Pánico</h3>
+                        <ul class="styled-list">
+                            <li><strong>Comunicación eficaz con el 112:</strong> indicar dirección exacta (centro,
+                                planta, aula/taller), qué ha sucedido, riesgos activos, número y estado de las víctimas,
+                                teléfono de contacto y <strong>no colgar nunca primero</strong>.</li>
+                            <li><strong>Autoprotección del socorrista:</strong> evitar convertirse en una segunda
+                                víctima. Usar guantes desechables y mascarilla de barrera ante sangre o fluidos
+                                corporales.</li>
+                            <li><strong>Gestión del pánico:</strong> mantener la serenidad, evitar aglomeraciones
+                                alrededor del herido, asumir el liderazgo delegando tareas concretas (llamar al 112,
+                                traer el DEA/botiquín), tapar al herido para evitar hipotermia y no moverlo salvo
+                                peligro inminente.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+         SECCIÓN 3: CLASIFICACIÓN Y ORDEN DE ATENCIÓN A HERIDOS (TRIAGE)
+         ------------------------------------------------------------------- -->
+        <section id="triage" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag--red">Sección 03</span>
+                    <h2>Clasificación y Orden de Atención a Heridos (Triage)</h2>
+                    <p>Priorización sanitaria ante accidentes con múltiples víctimas cuando los recursos iniciales son
+                        limitados.</p>
+                </div>
+
+                <div class="intro-box">
+                    <p>
+                        El <strong>triaje</strong> es el procedimiento de clasificación rápida de heridos utilizado en
+                        incidentes con múltiples víctimas para decidir el orden de atención y evacuación según la
+                        gravedad clínica y las posibilidades de supervivencia.
+                    </p>
+                    <p class="notice-inline">
+                        <strong>Aviso importante:</strong> El triaje profesional debe realizarse siempre siguiendo los
+                        protocolos oficiales establecidos y las indicaciones directas de los servicios de emergencia
+                        (112 / personal sanitario).
+                    </p>
+                </div>
+
+                <!-- Cuatro tarjetas visuales de colores -->
+                <div class="triage-grid">
+                    <article class="triage-card triage-card--red">
+                        <div class="triage-card__header">
+                            <span class="triage-tag">PRIORIDAD 1</span>
+                            <span class="triage-dot"></span>
+                        </div>
+                        <h3>ROJO · Atención Inmediata</h3>
+                        <p>Víctimas en peligro vital inmediato pero recuperables si reciben asistencia urgente.</p>
+                        <small>Ejemplos: parada cardiorrespiratoria presenciada, asfixia, hemorragia grave activa o
+                            shock.</small>
+                    </article>
+
+                    <article class="triage-card triage-card--yellow">
+                        <div class="triage-card__header">
+                            <span class="triage-tag">PRIORIDAD 2</span>
+                            <span class="triage-dot"></span>
+                        </div>
+                        <h3>AMARILLO · Atención Urgente</h3>
+                        <p>Pacientes que requieren cuidados médicos y vigilancia, pero cuya atención puede demorarse
+                            brevemente sin riesgo vital.</p>
+                        <small>Ejemplos: fracturas graves (fémur, pelvis) estables o hemorragias controladas.</small>
+                    </article>
+
+                    <article class="triage-card triage-card--green">
+                        <div class="triage-card__header">
+                            <span class="triage-tag">PRIORIDAD 3</span>
+                            <span class="triage-dot"></span>
+                        </div>
+                        <h3>VERDE · Lesiones Leves</h3>
+                        <p>Heridos no urgentes que pueden caminar o deambular por sí mismos hacia una zona segura.</p>
+                        <small>Ejemplos: heridas superficiales, contusiones, esguinces o quemaduras leves.</small>
+                    </article>
+
+                    <article class="triage-card triage-card--black">
+                        <div class="triage-card__header">
+                            <span class="triage-tag">SIN PRIORIDAD</span>
+                            <span class="triage-dot"></span>
+                        </div>
+                        <h3>NEGRO · Fallecidos / Irrecuperables</h3>
+                        <p>Categoría asignada según el protocolo de triaje aplicado a víctimas fallecidas o con lesiones
+                            incompatibles con la vida.</p>
+                        <small>Ejemplos: ausencia de respiración tras apertura de vía aérea o lesiones mortales
+                            irreversibles.</small>
+                    </article>
+                </div>
+
+                <!-- Métodos START y SHORT explicados por separado -->
+                <div class="grid-2 mt-lg">
+                    <article class="card card--border-blue">
+                        <h3>Método START (Simple Triage and Rapid Treatment)</h3>
+                        <p>Protocolo internacional de triaje rápido (menos de 60 segundos por víctima) basado en cuatro
+                            pasos secuenciales:</p>
+                        <ol class="numbered-list">
+                            <li><strong>Deambulación:</strong> si el herido puede caminar por su propio pie hasta el
+                                punto indicado $\rightarrow$ <strong>Tarjeta Verde</strong>.</li>
+                            <li><strong>Respiración:</strong> si no camina, se valora la respiración. Si no respira tras
+                                abrir vía aérea $\rightarrow$ <strong>Tarjeta Negra</strong>. Si respira a más de 30 rpm
+                                $\rightarrow$ <strong>Tarjeta Roja</strong>.</li>
+                            <li><strong>Perfusión (circulación):</strong> si respira &lt; 30 rpm, se evalúa el pulso
+                                radial o relleno capilar (&gt; 2 s) $\rightarrow$ si falla, <strong>Tarjeta
+                                    Roja</strong>.</li>
+                            <li><strong>Estado mental:</strong> si tiene pulso radial, se pide una orden sencilla
+                                (abrir/cerrar ojos). Si no responde $\rightarrow$ <strong>Tarjeta Roja</strong>; si
+                                obedece $\rightarrow$ <strong>Tarjeta Amarilla</strong>.</li>
+                        </ol>
+                    </article>
+
+                    <article class="card card--border-green">
+                        <h3>Método SHORT (Primeros Intervinientes)</h3>
+                        <p>Método simplificado en castellano diseñado para personal no sanitario (brigadas de empresa,
+                            policía, bomberos):</p>
+                        <ul class="styled-list">
+                            <li><strong>S — Sale caminando:</strong> si la víctima puede desplazarse sola $\rightarrow$
+                                <strong>Tarjeta Verde</strong>.
+                            </li>
+                            <li><strong>H — Habla sin dificultad y O — Obedece órdenes sencillas:</strong> si cumple
+                                ambas (sin hemorragia grave) $\rightarrow$ <strong>Tarjeta Amarilla</strong>.</li>
+                            <li><strong>R — Respira:</strong> si no habla ni obedece, se comprueba si respira. Si no
+                                respira tras maniobra frente-mentón $\rightarrow$ <strong>Tarjeta Negra</strong>; si
+                                respira $\rightarrow$ <strong>Tarjeta Roja</strong>.</li>
+                            <li><strong>T — Taponar hemorragias:</strong> ante cualquier hemorragia importante se
+                                comprime de inmediato y se clasifica como <strong>Tarjeta Roja</strong>.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+         SECCIÓN 4: SOPORTE VITAL BÁSICO Y REANIMACIÓN CARDIOPULMONAR (SVB/RCP)
+         ------------------------------------------------------------------- -->
+        <section id="svb-rcp" class="section section--alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag--blue">Sección 04</span>
+                    <h2>Soporte Vital Básico y Reanimación Cardiopulmonar</h2>
+                    <p>Actuación secuencial ante la parada cardiorrespiratoria siguiendo las guías del Consejo Europeo
+                        de Resucitación (ERC 2025).</p>
+                </div>
+
+                <!-- 4.1. Cadena de supervivencia (Visual) -->
+                <div class="subsection">
+                    <h3>4.1. Cadena de Supervivencia</h3>
+                    <p class="mb-md">Representa los cuatro eslabones consecutivos e interrelacionados necesarios para
+                        maximizar la supervivencia tras una parada cardíaca:</p>
+                    <div class="chain-grid">
+                        <div class="chain-step">
+                            <span class="chain-num">1</span>
+                            <div class="chain-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                            </div>
+                            <h4>Reconocimiento y 112</h4>
+                            <p>Identificar precozmente la parada cardíaca y alertar de inmediato al 112.</p>
+                        </div>
+                        <div class="chain-step">
+                            <span class="chain-num">2</span>
+                            <div class="chain-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg>
+                            </div>
+                            <h4>RCP Precoz</h4>
+                            <p>Iniciar compresiones torácicas de calidad al instante para ganar tiempo.</p>
+                        </div>
+                        <div class="chain-step">
+                            <span class="chain-num">3</span>
+                            <div class="chain-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                                </svg>
+                            </div>
+                            <h4>Desfibrilación (DEA)</h4>
+                            <p>Aplicar el desfibrilador lo antes posible para reiniciar el ritmo cardíaco.</p>
+                        </div>
+                        <div class="chain-step">
+                            <span class="chain-num">4</span>
+                            <div class="chain-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <rect x="3" y="3" width="18" height="18" rx="3" />
+                                    <path d="M12 8v8M8 12h8" />
+                                </svg>
+                            </div>
+                            <h4>Cuidados Avanzados</h4>
+                            <p>Soporte vital avanzado hospitalario y recuperación neurológica.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjetas de datos clave de la RCP -->
+                <div class="rcp-metrics">
+                    <div class="metric-card">
+                        <span class="metric-value">100–120</span>
+                        <span class="metric-label">Compresiones / minuto</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-value">5–6 cm</span>
+                        <span class="metric-label">Profundidad en adultos</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-value">30 : 2</span>
+                        <span class="metric-label">Compresiones / ventilaciones</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-value">Solo manos</span>
+                        <span class="metric-label">Si no sabes ventilar, no pares</span>
+                    </div>
+                    <div class="metric-card metric-card--highlight">
+                        <span class="metric-value">DEA / DESA</span>
+                        <span class="metric-label">Uso temprano tras llamar al 112</span>
+                    </div>
+                </div>
+
+                <!-- 4.2 a 4.5: Algoritmo, RCP, DEA y PLS con ilustración SVG y acordeones -->
+                <div class="grid-2 mt-lg">
+                    <article class="card">
+                        <h3>4.2. Algoritmo de actuación en SVB en adultos</h3>
+                        <ol class="numbered-list">
+                            <li><strong>Seguridad y consciencia:</strong> comprobar que la zona es segura, hablar alto a
+                                la víctima y sacudirle suavemente los hombros.</li>
+                            <li><strong>Pedir ayuda:</strong> si no responde, gritar pidiendo ayuda, llamar al
+                                <strong>112</strong> en manos libres y solicitar que traigan un desfibrilador (DEA).
+                            </li>
+                            <li><strong>Abrir vía aérea y comprobar respiración:</strong> realizar la maniobra
+                                frente-mentón y comprobar si respira normalmente (<em>ver, oír, sentir</em>) durante
+                                <strong>máximo 10 segundos</strong>.
+                            </li>
+                            <li><strong>Decisión:</strong> si respira con normalidad, colocar en <strong>Posición
+                                    Lateral de Seguridad (PLS)</strong> y vigilar; si no respira o solo jadea (boqueadas
+                                agónicas), iniciar <strong>RCP de inmediato</strong>.</li>
+                        </ol>
+
+                        <!-- Diagrama visual esquemático de manos en esternón -->
+                        <div class="illustration-box mt-md">
+                            <svg viewBox="0 0 360 120" width="100%" height="120" role="img"
+                                aria-label="Esquema de colocación de manos en el centro del pecho y ritmo 30:2">
+                                <rect x="2" y="2" width="356" height="116" rx="14" fill="#F1F5F9" stroke="#CBD5E1" />
+                                <circle cx="65" cy="60" r="36" fill="#DBEAFE" stroke="#2563EB" stroke-width="2" />
+                                <path d="M53 60h24M65 48v24" stroke="#2563EB" stroke-width="4" stroke-linecap="round" />
+                                <text x="120" y="42" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif"
+                                    font-weight="700" font-size="13">Centro del pecho (mitad inferior del
+                                    esternón)</text>
+                                <text x="120" y="64" fill="#334155" font-family="Plus Jakarta Sans, sans-serif"
+                                    font-size="12">• Brazos rectos y perpendiculares al tórax.</text>
+                                <text x="120" y="84" fill="#334155" font-family="Plus Jakarta Sans, sans-serif"
+                                    font-size="12">• Dejar reexpandir el pecho tras cada compresión.</text>
+                            </svg>
+                        </div>
+                    </article>
+
+                    <div class="accordion-stack">
+                        <!-- 4.3 RCP -->
+                        <details class="accordion" open>
+                            <summary class="accordion__summary">
+                                <span>4.3. Técnica de RCP: Compresiones y Ventilaciones</span>
+                                <span class="accordion__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="accordion__content">
+                                <p><strong>Compresiones torácicas:</strong> colocar a la víctima boca arriba sobre una
+                                    superficie dura. Apoyar el talón de una mano en el centro del pecho, entrelazar la
+                                    otra encima, mantener los brazos rectos y comprimir <strong>5–6 cm</strong> a un
+                                    ritmo de <strong>100–120 compresiones/minuto</strong>.</p>
+                                <p><strong>Ventilaciones:</strong> si se está entrenado, alternar <strong>30
+                                        compresiones con 2 ventilaciones</strong> de 1 segundo (pinzando la nariz y
+                                    comprobando que se eleva el pecho). Si no se sabe ventilar o no es seguro, realizar
+                                    <strong>compresiones torácicas continuas</strong> sin interrupción.
+                                </p>
+                                <p><strong>Cuándo detenerse:</strong> únicamente cuando llegue el equipo sanitario y
+                                    tome el relevo, la víctima recupere la respiración normal o el socorrista quede
+                                    exhausto.</p>
+                            </div>
+                        </details>
+
+                        <!-- 4.4 DEA / DESA -->
+                        <details class="accordion">
+                            <summary class="accordion__summary">
+                                <span>4.4. Uso e importancia del Desfibrilador (DEA / DESA)</span>
+                                <span class="accordion__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="accordion__content">
+                                <p>El desfibrilador analiza el ritmo cardíaco y aplica una descarga eléctrica si detecta
+                                    arritmias mortales (fibrilación ventricular). El <strong>DEA</strong> descarga
+                                    automáticamente y el <strong>DESA</strong> requiere pulsar el botón iluminado cuando
+                                    el aparato lo indica.</p>
+                                <ol class="numbered-list">
+                                    <li>Encender el dispositivo y seguir sus instrucciones de voz.</li>
+                                    <li>Descubrir el pecho (secarlo si está mojado) y pegar los parches adhesivos según
+                                        el dibujo: uno bajo la clavícula derecha y otro en el costado izquierdo bajo la
+                                        axila.</li>
+                                    <li><strong>¡Nadie toca a la víctima!</strong> Durante el análisis del ritmo y la
+                                        descarga, asegurar que nadie esté en contacto con el paciente.</li>
+                                    <li>Tras la descarga (o si indica que no está aconsejada), reanudar de inmediato la
+                                        RCP 30:2.</li>
+                                </ol>
+                            </div>
+                        </details>
+
+                        <!-- 4.5 PLS -->
+                        <details class="accordion">
+                            <summary class="accordion__summary">
+                                <span>4.5. Posición Lateral de Seguridad (PLS)</span>
+                                <span class="accordion__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="accordion__content">
+                                <p>Se emplea en víctimas <strong>inconscientes que respiran con normalidad</strong> y no
+                                    presentan sospecha de traumatismo grave o lesión medular, evitando que la lengua
+                                    obstruya la garganta o que aspiren vómito.</p>
+                                <ol class="numbered-list">
+                                    <li>Arrodillarse junto a la víctima y colocar el brazo más cercano a nosotros en
+                                        ángulo recto (90°) con la palma hacia arriba.</li>
+                                    <li>Cruzar el brazo más alejado sobre el pecho y apoyar el dorso de su mano contra
+                                        la mejilla más cercana a nosotros.</li>
+                                    <li>Flexionar la rodilla más alejada manteniendo el pie apoyado en el suelo y tirar
+                                        suavemente de ella para girar el cuerpo hacia nosotros.</li>
+                                    <li>Inclinar ligeramente la cabeza hacia atrás para mantener abierta la vía aérea y
+                                        comprobar la respiración cada minuto hasta que llegue el 112.</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+         SECCIÓN 5: OTRAS EMERGENCIAS Y RIESGOS ESPECÍFICOS DE DAW
+         ------------------------------------------------------------------- -->
+        <section id="otras-emergencias" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag--yellow">Sección 05</span>
+                    <h2>Otras Emergencias y Riesgos Específicos de DAW</h2>
+                    <p>Despliega cada protocolo para consultar definición, identificación, actuación correcta, errores a
+                        evitar y cuándo llamar al 112.</p>
+                </div>
+
+                <!-- Acordeones independientes 5.1 a 5.6 -->
+                <div class="accordion-stack">
+
+                    <!-- 5.1 Atragantamiento -->
+                    <details class="accordion">
+                        <summary class="accordion__summary">
+                            <span>5.1. Atragantamiento (OVACE), Maniobra de Heimlich y Golpes Interescapulares</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </summary>
+                        <div class="accordion__content">
+                            <div class="protocol-grid">
+                                <div>
+                                    <h4>Definición e identificación</h4>
+                                    <p>Obstrucción de la vía aérea por un alimento u objeto extraño. Puede ser
+                                        <strong>parcial</strong> (la víctima tose con fuerza y puede hablar) o
+                                        <strong>total/grave</strong> (no puede hablar, respirar ni toser, se lleva las
+                                        manos al cuello y presenta cianosis).
+                                    </p>
+                                    <h4>Cómo actuar correctamente</h4>
+                                    <ul class="styled-list">
+                                        <li><strong>Obstrucción parcial:</strong> animarla a seguir tosiendo con fuerza
+                                            para expulsar el objeto por sí sola.</li>
+                                        <li><strong>Obstrucción total consciente:</strong> inclinarla hacia delante y
+                                            dar <strong>5 palmadas interescapulares</strong> firmes con el talón de la
+                                            mano. Si no sale, aplicar <strong>5 compresiones abdominales (maniobra de
+                                                Heimlich)</strong> colocando el puño 4 dedos por encima del ombligo,
+                                            presionando hacia dentro y hacia arriba. Alternar 5 y 5.</li>
+                                        <li><strong>Si queda inconsciente:</strong> tumbarla con cuidado en el suelo,
+                                            llamar al 112 e iniciar <strong>RCP</strong> inmediatamente.</li>
+                                    </ul>
+                                </div>
+                                <div class="protocol-side">
+                                    <div class="alert-box alert-box--avoid">
+                                        <h4>Qué acciones evitar</h4>
+                                        <ul>
+                                            <li><strong>Nunca</strong> dar golpes en la espalda si la víctima está
+                                                tosiendo eficazmente.</li>
+                                            <li>No introducir los dedos a ciegas en la boca (podría empujar el objeto
+                                                hacia dentro).</li>
+                                            <li>En embarazadas o personas muy obesas, realizar compresiones torácicas en
+                                                lugar de abdominales.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="alert-box alert-box--112">
+                                        <h4>Cuándo llamar al 112</h4>
+                                        <p>De inmediato ante cualquier obstrucción grave donde la persona no pueda
+                                            hablar ni toser, o si pierde el conocimiento.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- 5.2 Riesgos eléctricos y electrocución -->
+                    <details class="accordion">
+                        <summary class="accordion__summary">
+                            <span>5.2. Riesgos Eléctricos y Electrocución</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </summary>
+                        <div class="accordion__content">
+                            <div class="protocol-grid">
+                                <div>
+                                    <h4>Definición e identificación</h4>
+                                    <p>Paso de corriente eléctrica a través del cuerpo humano. Puede provocar
+                                        tetanización muscular (imposibilidad de soltarse a partir de 10 mA), quemaduras
+                                        de entrada y salida, fibrilación ventricular o parada cardiorrespiratoria.</p>
+                                    <h4>Cómo actuar correctamente</h4>
+                                    <ul class="styled-list">
+                                        <li><strong>Cortar la corriente</strong> desde el interruptor diferencial o
+                                            cuadro general antes de acercarse.</li>
+                                        <li>Si no es posible cortar la luz, separar a la víctima empleando un
+                                            <strong>objeto aislante seco</strong> (palo de madera, silla de plástico,
+                                            pértiga) situándose sobre una superficie seca.
+                                        </li>
+                                        <li>Una vez aislada, evaluar consciencia y respiración; iniciar
+                                            <strong>RCP</strong> si no respira y cubrir quemaduras con gasas estériles.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="protocol-side">
+                                    <div class="alert-box alert-box--avoid">
+                                        <h4>Qué acciones evitar</h4>
+                                        <ul>
+                                            <li><strong>Jamás tocar directamente</strong> a una persona que sigue en
+                                                contacto con la corriente.</li>
+                                            <li>No usar objetos metálicos ni húmedos para separarla.</li>
+                                            <li>En alta tensión (&gt; 1.000 V), no acercarse (riesgo de arco eléctrico a
+                                                distancia) hasta que la compañía corte el suministro.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="alert-box alert-box--112">
+                                        <h4>Cuándo llamar al 112</h4>
+                                        <p><strong>Siempre</strong>, incluso si la víctima parece haberse recuperado, ya
+                                            que pueden aparecer arritmias cardíacas diferidas o lesiones internas.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- 5.3 Contusiones, fracturas, esguinces y lesiones ergonómicas -->
+                    <details class="accordion">
+                        <summary class="accordion__summary">
+                            <span>5.3. Contusiones, Fracturas, Esguinces y Lesiones Ergonómicas</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </summary>
+                        <div class="accordion__content">
+                            <div class="protocol-grid">
+                                <div>
+                                    <h4>Definición e identificación</h4>
+                                    <p><strong>Contusión:</strong> lesión interna por impacto sin rotura de piel (dolor
+                                        y hematoma). <strong>Esguince:</strong> distensión o rotura de ligamentos
+                                        articulares (hinchazón e impotencia funcional). <strong>Fractura:</strong>
+                                        rotura total o parcial de un hueso (abierta o cerrada) con dolor intenso,
+                                        deformidad, acortamiento e incapacidad de movimiento.</p>
+                                    <h4>Cómo actuar correctamente</h4>
+                                    <ul class="styled-list">
+                                        <li><strong>Contusiones y esguinces:</strong> reposo de la articulación, aplicar
+                                            frío local envuelto en un paño (nunca directo) y elevar la extremidad.</li>
+                                        <li><strong>Fracturas:</strong> inmovilizar el miembro afectado <strong>tal y
+                                                como se encuentre</strong> (usando férulas o cabestrillos), retirar
+                                            anillos o relojes antes de que se inflame y cubrir con gasas estériles si es
+                                            fractura abierta.</li>
+                                    </ul>
+                                </div>
+                                <div class="protocol-side">
+                                    <div class="alert-box alert-box--avoid">
+                                        <h4>Qué acciones evitar</h4>
+                                        <ul>
+                                            <li><strong>Nunca intentar recolocar o reducir</strong> un hueso fracturado
+                                                ni una luxación.</li>
+                                            <li>No mover al herido si se sospecha traumatismo en columna vertebral,
+                                                cuello o pelvis.</li>
+                                            <li>No aplicar calor ni masajes en las primeras 48 horas tras un esguince o
+                                                contusión.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="alert-box alert-box--112">
+                                        <h4>Cuándo llamar al 112</h4>
+                                        <p>Ante fracturas abiertas, deformidades evidentes, afectación de fémur, pelvis,
+                                            cráneo o columna vertebral, o pérdida de sensibilidad/pulso distal.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- 5.4 Heridas, hemorragias, vendajes y torniquetes -->
+                    <details class="accordion">
+                        <summary class="accordion__summary">
+                            <span>5.4. Heridas, Hemorragias, Vendajes y Torniquetes</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </summary>
+                        <div class="accordion__content">
+                            <div class="protocol-grid">
+                                <div>
+                                    <h4>Definición e identificación</h4>
+                                    <p><strong>Hemorragia:</strong> salida de sangre por rotura de vasos sanguíneos
+                                        (arterial: rojo vivo a borbotones; venosa: oscura y continua; capilar: en
+                                        sábana). Pueden ser externas, internas (palidez, piel fría, pulso rápido y
+                                        débil) o exteriorizadas (nariz, oídos).</p>
+                                    <h4>Cómo actuar correctamente</h4>
+                                    <ul class="styled-list">
+                                        <li><strong>Hemorragia externa:</strong> ponerse guantes, tumbar al herido,
+                                            elevar el miembro y aplicar <strong>compresión directa</strong> con gasas
+                                            limpias durante al menos 10 minutos; fijar con vendaje compresivo.</li>
+                                        <li><strong>Hemorragia nasal:</strong> comprimir la fosa nasal contra el tabique
+                                            5 minutos manteniendo la cabeza recta.</li>
+                                        <li><strong>Torniquete:</strong> solo en extremidades ante hemorragia
+                                            exanguinante potencialmente mortal que no cede con presión directa,
+                                            colocando el dispositivo 5 cm por encima de la herida y <strong>anotando la
+                                                hora exacta</strong>.</li>
+                                    </ul>
+                                </div>
+                                <div class="protocol-side">
+                                    <div class="alert-box alert-box--avoid">
+                                        <h4>Qué acciones evitar</h4>
+                                        <ul>
+                                            <li><strong>Nunca retirar la primera gasa empapada</strong> (arrancaría el
+                                                coágulo; colocar nuevas gasas encima).</li>
+                                            <li>No extraer objetos clavados (inmovilizarlos alrededor).</li>
+                                            <li>No echar la cabeza hacia atrás en sangrado nasal ni taponar el oído si
+                                                sale sangre tras un golpe craneal (colocar en PLS sobre el oído
+                                                sangrante).</li>
+                                        </ul>
+                                    </div>
+                                    <div class="alert-box alert-box--112">
+                                        <h4>Cuándo llamar al 112</h4>
+                                        <p>Hemorragias arteriales o abundantes que no cesan en 10 minutos, sospecha de
+                                            hemorragia interna, sangrado de oídos o necesidad de torniquete.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- 5.5 Quemaduras térmicas y químicas -->
+                    <details class="accordion">
+                        <summary class="accordion__summary">
+                            <span>5.5. Quemaduras Térmicas y Químicas</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </summary>
+                        <div class="accordion__content">
+                            <div class="protocol-grid">
+                                <div>
+                                    <h4>Definición e identificación</h4>
+                                    <p>Lesiones tisulares por calor, llamas, electricidad o productos químicos.
+                                        <strong>1.º grado:</strong> eritema y dolor (epidermis). <strong>2.º
+                                            grado:</strong> ampollas (flictenas) y dolor intenso. <strong>3.º
+                                            grado:</strong> destrucción profunda, aspecto blanquecino o carbonizado e
+                                        insensibilidad por daño nervioso.
+                                    </p>
+                                    <h4>Cómo actuar correctamente</h4>
+                                    <ul class="styled-list">
+                                        <li><strong>Quemadura térmica:</strong> sofocar llamas con manta no acrílica o
+                                            haciendo rodar a la víctima. Refrescar con <strong>agua corriente fresca
+                                                durante 15–20 minutos</strong>, retirar joyas/relojes antes de que
+                                            inflame y cubrir con gasas estériles húmedas.</li>
+                                        <li><strong>Quemadura química (cáusticos/ácidos):</strong> protegerse con
+                                            guantes, retirar ropa impregnada y lavar con <strong>agua muy abundante
+                                                durante 20–30 minutos</strong> (cepillando antes si es producto químico
+                                            seco en polvo).</li>
+                                    </ul>
+                                </div>
+                                <div class="protocol-side">
+                                    <div class="alert-box alert-box--avoid">
+                                        <h4>Qué acciones evitar</h4>
+                                        <ul>
+                                            <li><strong>Nunca echar agua</strong> sobre llamas causadas por líquidos
+                                                inflamables (gasolina/alcohol), ya que extiende el fuego.</li>
+                                            <li>No aplicar hielo directo, pomadas, pasta de dientes ni remedios caseros.
+                                            </li>
+                                            <li>No reventar las ampollas ni arrancar ropa adherida a la piel.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="alert-box alert-box--112">
+                                        <h4>Cuándo llamar al 112</h4>
+                                        <p>Quemaduras de 2.º grado extensas, cualquier quemadura de 3.º grado,
+                                            quemaduras químicas o eléctricas, y las localizadas en cara, cuello, manos,
+                                            pies o genitales.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- 5.6 Pérdida de conocimiento, lipotimias, síncopes y convulsiones -->
+                    <details class="accordion">
+                        <summary class="accordion__summary">
+                            <span>5.6. Pérdida de Conocimiento, Lipotimias, Síncopes y Crisis Convulsivas</span>
+                            <span class="accordion__icon" aria-hidden="true"></span>
+                        </summary>
+                        <div class="accordion__content">
+                            <div class="protocol-grid">
+                                <div>
+                                    <h4>Definición e identificación</h4>
+                                    <p><strong>Lipotimia:</strong> desvanecimiento breve y superficial por bajada
+                                        transitoria del flujo sanguíneo cerebral (mareo, palidez, sudor frío, visión
+                                        borrosa). <strong>Síncope:</strong> pérdida súbita y breve de consciencia por
+                                        interrupción momentánea de la circulación. <strong>Crisis
+                                            convulsiva/epiléptica:</strong> contracciones musculares involuntarias
+                                        bruscas, rigidez, pérdida de consciencia y posible salivación.</p>
+                                    <h4>Cómo actuar correctamente</h4>
+                                    <ul class="styled-list">
+                                        <li><strong>Lipotimia/Síncope:</strong> tumbar boca arriba, aflojar ropa
+                                            apretada, ventilar el espacio y <strong>elevar las piernas unos
+                                                45–90°</strong> (si respira y no hay traumatismo).</li>
+                                        <li><strong>Crisis convulsiva:</strong> mantener la calma, retirar objetos
+                                            cercanos con los que pueda golpearse, <strong>acolchar la cabeza</strong>
+                                            con una prenda blanda y cronometrar la duración. Al ceder las convulsiones,
+                                            comprobar respiración y colocar en <strong>PLS</strong>.</li>
+                                    </ul>
+                                </div>
+                                <div class="protocol-side">
+                                    <div class="alert-box alert-box--avoid">
+                                        <h4>Qué acciones evitar</h4>
+                                        <ul>
+                                            <li><strong>Nunca introducir objetos ni dedos en la boca</strong> durante
+                                                una convulsión (no se tragan la lengua y existe riesgo de lesión grave).
+                                            </li>
+                                            <li>No sujetar con fuerza las extremidades para frenar los espasmos.</li>
+                                            <li>No dar agua, comida ni medicamentos a una persona inconsciente o recién
+                                                recuperada.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="alert-box alert-box--112">
+                                        <h4>Cuándo llamar al 112</h4>
+                                        <p>Si la víctima no recupera la consciencia en 1–2 minutos, si es su primera
+                                            crisis convulsiva, si la convulsión dura <strong>5 minutos o más</strong>,
+                                            se repite o hay lesión en la cabeza.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Bloque específico de Prevención de Riesgos en DAW -->
+                <div class="daw-box mt-lg">
+                    <div class="daw-box__header">
+                        <span class="section-tag tag--blue">Enfoque Profesional · 1.º DAW</span>
+                        <h3>Prevención de Riesgos Laborales en el Desarrollo de Aplicaciones Web</h3>
+                        <p>El trabajo prolongado frente a Pantallas de Visualización de Datos (PVD) y equipos
+                            informáticos conlleva riesgos ergonómicos, visuales y eléctricos específicos que debemos
+                            prevenir en el aula y en la empresa:</p>
+                    </div>
+
+                    <div class="daw-grid">
+                        <div class="daw-item">
+                            <h4>1. Posturas forzadas y ergonomía</h4>
+                            <p>Espalda recta apoyada en respaldo regulable (silla de 5 ruedas), antebrazos a 90° sobre
+                                la mesa, pies apoyados en el suelo o reposapiés y parte superior del monitor a la
+                                <strong>altura de los ojos</strong> (nunca por encima) para evitar cervicalgias y
+                                síndrome del túnel carpiano.
+                            </p>
+                        </div>
+                        <div class="daw-item">
+                            <h4>2. Fatiga visual y PVD</h4>
+                            <p>Colocar la pantalla en <strong>ángulo de 90° respecto a las ventanas</strong> (nunca de
+                                frente ni de espaldas) para evitar deslumbramientos y reflejos, mantener una iluminación
+                                de unos <strong>300 lux</strong> y aplicar la regla 20-20-20 junto con pausas de
+                                <strong>10 minutos cada 2 horas</strong>.
+                            </p>
+                        </div>
+                        <div class="daw-item">
+                            <h4>3. Cables deteriorados y sobrecargas</h4>
+                            <p>No sobrecargar regletas con múltiples equipos de alto consumo, revisar el aislamiento de
+                                cargadores y fuentes de alimentación, canalizar el cableado para evitar tropiezos y
+                                <strong>desconectar siempre los equipos</strong> antes de abrir una torre o manipular
+                                hardware.
+                            </p>
+                        </div>
+                        <div class="daw-item">
+                            <h4>4. Carga mental y sedentarismo</h4>
+                            <p>Alternar tareas de programación intensa y depuración con breves estiramientos musculares,
+                                mantener la temperatura del aula/oficina entre <strong>19 °C y 23 °C</strong> y evitar
+                                jornadas continuadas sin descanso.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+         SECCIÓN 6: ACTUACIÓN ANTE EMERGENCIAS GENERALES
+         ------------------------------------------------------------------- -->
+        <section id="emergencias-generales" class="section section--alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag--red">Sección 06</span>
+                    <h2>Actuación ante Emergencias</h2>
+                    <p>Protocolos de autoprotección y evacuación ante catástrofes o incidentes graves en el centro
+                        educativo o lugar de trabajo.</p>
+                </div>
+
+                <div class="emergencies-grid">
+                    <!-- Tarjeta 1: Incendios -->
+                    <article class="emergency-card emergency-card--red">
+                        <div class="emergency-card__head">
+                            <div class="emergency-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M8.5 14.5A2.5 2.5 0 0011 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 11-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 002.5 2.5z" />
+                                </svg>
+                            </div>
+                            <h3>Incendios</h3>
+                        </div>
+                        <details class="accordion accordion--compact">
+                            <summary class="accordion__summary">
+                                <span>Ver protocolo de actuación</span>
+                                <span class="accordion__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="accordion__content">
+                                <ol class="numbered-list">
+                                    <li>Activar el pulsador de alarma, avisar al <strong>112</strong> y al jefe de
+                                        emergencias.</li>
+                                    <li>Si es un conato controlable y sabes usarlo, emplear el extintor adecuado
+                                        (<strong>CO₂ en cuadros eléctricos/ordenadores</strong>; polvo ABC en
+                                        sólidos/líquidos/gases) apuntando a la base de las llamas.</li>
+                                    <li>Evacuar ordenadamente siguiendo las vías señalizadas hacia el punto de reunión,
+                                        <strong>cerrando puertas sin llave</strong> al salir y <strong>sin usar
+                                            ascensores</strong>.
+                                    </li>
+                                    <li>Si hay humo, avanzar agachado o a gatas cubriendo nariz y boca con un pañuelo
+                                        húmedo. Si prende la ropa, rodar por el suelo.</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </article>
+
+                    <!-- Tarjeta 2: Terremotos -->
+                    <article class="emergency-card emergency-card--yellow">
+                        <div class="emergency-card__head">
+                            <div class="emergency-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M2 12h4l3-7 4 14 3-7h6" />
+                                </svg>
+                            </div>
+                            <h3>Terremotos</h3>
+                        </div>
+                        <details class="accordion accordion--compact">
+                            <summary class="accordion__summary">
+                                <span>Ver protocolo de actuación</span>
+                                <span class="accordion__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="accordion__content">
+                                <ol class="numbered-list">
+                                    <li><strong>Durante el temblor:</strong> mantener la calma y aplicar la regla
+                                        <em>agacharse, cubrirse y agarrarse</em> debajo de una mesa sólida o junto a un
+                                        pilar estructural.
+                                    </li>
+                                    <li>Alejarse de ventanas, cristaleras, estanterías altas y objetos que puedan caer.
+                                        <strong>No salir corriendo</strong> durante la sacudida ni usar ascensores.
+                                    </li>
+                                    <li><strong>Tras el temblor:</strong> evacuar por las escaleras hacia un espacio
+                                        abierto lejos de edificios, fachadas y tendidos eléctricos, siguiendo las
+                                        indicaciones del IGN y Protección Civil.</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </article>
+
+                    <!-- Tarjeta 3: Electrocuciones -->
+                    <article class="emergency-card emergency-card--blue">
+                        <div class="emergency-card__head">
+                            <div class="emergency-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                                </svg>
+                            </div>
+                            <h3>Electrocuciones</h3>
+                        </div>
+                        <details class="accordion accordion--compact">
+                            <summary class="accordion__summary">
+                                <span>Ver protocolo de actuación</span>
+                                <span class="accordion__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="accordion__content">
+                                <ol class="numbered-list">
+                                    <li><strong>Proteger:</strong> cortar de inmediato la alimentación eléctrica desde
+                                        el cuadro general o diferencial antes de acercarse.</li>
+                                    <li>Si no puede cortarse la corriente, separar al accidentado utilizando
+                                        exclusivamente materiales aislantes secos (madera, plástico).</li>
+                                    <li><strong>Avisar:</strong> llamar al <strong>112</strong> indicando que se trata
+                                        de un accidente eléctrico.</li>
+                                    <li><strong>Socorrer:</strong> comprobar respiración, iniciar RCP si es necesario y
+                                        cubrir las quemaduras eléctricas con gasas estériles.</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </article>
+
+                    <!-- Tarjeta 4: Inundaciones -->
+                    <article class="emergency-card emergency-card--green">
+                        <div class="emergency-card__head">
+                            <div class="emergency-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M2 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0M12 3v8M8 7l4-4 4 4" />
+                                </svg>
+                            </div>
+                            <h3>Inundaciones</h3>
+                        </div>
+                        <details class="accordion accordion--compact">
+                            <summary class="accordion__summary">
+                                <span>Ver protocolo de actuación</span>
+                                <span class="accordion__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="accordion__content">
+                                <ol class="numbered-list">
+                                    <li>Desconectar la electricidad general y cerrar las llaves de paso de agua y gas si
+                                        es seguro hacerlo.</li>
+                                    <li>Subir a las <strong>plantas superiores o zonas elevadas</strong> del edificio;
+                                        abandonar de inmediato sótanos, plantas bajas y garajes.</li>
+                                    <li><strong>No tocar aparatos ni cuadros eléctricos mojados</strong>, ni atravesar
+                                        zonas inundadas o corrientes de agua a pie o en vehículo.</li>
+                                    <li>Seguir en todo momento los avisos oficiales del <strong>112 Andalucía</strong> y
+                                        Protección Civil.</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+         SECCIÓN 7: GUÍA RÁPIDA DE PRIMEROS AUXILIOS
+         ------------------------------------------------------------------- -->
+        <section id="guia-rapida" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag--red">Sección 07 · Consulta Inmediata</span>
+                    <h2>Guía Rápida de Primeros Auxilios</h2>
+                    <p>Instrucciones esenciales paso a paso para actuar en segundos ante las cuatro urgencias más
+                        críticas.</p>
+                </div>
+
+                <div class="quick-grid">
+                    <article class="quick-card quick-card--blue">
+                        <span class="quick-badge">URGENCIA 01</span>
+                        <h3>Heridas y Hemorragias</h3>
+                        <ul>
+                            <li><strong>1.</strong> Ponte guantes y tumba al herido.</li>
+                            <li><strong>2.</strong> Presiona directamente sobre la herida con gasas limpias durante
+                                <strong>10 minutos</strong>.
+                            </li>
+                            <li><strong>3.</strong> Eleva la extremidad; si se empapa la gasa, pon otra encima
+                                <strong>sin quitar la primera</strong>.
+                            </li>
+                            <li><strong>4.</strong> No extraigas objetos clavados y llama al <strong>112</strong> si el
+                                sangrado es abundante.</li>
+                        </ul>
+                    </article>
+
+                    <article class="quick-card quick-card--yellow">
+                        <span class="quick-badge">URGENCIA 02</span>
+                        <h3>Electrocución</h3>
+                        <ul>
+                            <li><strong>1.</strong> <strong>No toques</strong> a la víctima mientras esté en contacto
+                                con la corriente.</li>
+                            <li><strong>2.</strong> Corta el interruptor general o sepárala con un objeto aislante seco
+                                (madera/plástico).</li>
+                            <li><strong>3.</strong> Llama al <strong>112</strong> de inmediato.</li>
+                            <li><strong>4.</strong> Comprueba si respira; inicia RCP si hay parada y cubre las
+                                quemaduras.</li>
+                        </ul>
+                    </article>
+
+                    <article class="quick-card quick-card--red">
+                        <span class="quick-badge">URGENCIA 03</span>
+                        <h3>Parada Cardíaca</h3>
+                        <ul>
+                            <li><strong>1.</strong> Comprueba consciencia y respiración en <strong>máximo 10
+                                    segundos</strong>.</li>
+                            <li><strong>2.</strong> Si no respira, llama al <strong>112</strong> (manos libres) y pide
+                                un <strong>DEA</strong>.</li>
+                            <li><strong>3.</strong> Inicia compresiones en el centro del pecho: <strong>5–6 cm</strong>
+                                a <strong>100–120/min</strong> (30:2 o solo manos).</li>
+                            <li><strong>4.</strong> Enciende el DEA en cuanto llegue y sigue sus instrucciones de voz.
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="quick-card quick-card--green">
+                        <span class="quick-badge">URGENCIA 04</span>
+                        <h3>Quemaduras</h3>
+                        <ul>
+                            <li><strong>1.</strong> Apaga llamas con manta no acrílica o rodando (<strong>nunca
+                                    agua</strong> si hay gasolina).</li>
+                            <li><strong>2.</strong> Refresca con agua corriente fresca <strong>15–20 min</strong> (20–30
+                                min si es químico).</li>
+                            <li><strong>3.</strong> Retira anillos/relojes, pero <strong>nunca ropa pegada</strong> ni
+                                revientes ampollas.</li>
+                            <li><strong>4.</strong> Cubre con gasa estéril húmeda y acude a urgencias o llama al
+                                <strong>112</strong>.
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+         SECCIÓN 8: BIBLIOGRAFÍA Y FUENTES OFICIALES
+         ------------------------------------------------------------------- -->
+        <section id="bibliografia" class="section section--alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag tag--blue">Sección 08</span>
+                    <h2>Bibliografía y Fuentes Oficiales</h2>
+                    <p>Documentación normativa, guías sanitarias vigentes (ERC 2025) y organismos públicos de referencia
+                        utilizados en este manual.</p>
+                </div>
+
+                <div class="sources-grid">
+                    <a href="https://www2.cruzroja.es/" target="_blank" rel="noopener noreferrer" class="source-card">
+                        <span class="source-org">Cruz Roja Española</span>
+                        <p>Guías de Primeros Auxilios, Soporte Vital Básico y actuación ciudadana ante emergencias.</p>
+                        <span class="source-url">cruzroja.es ↗</span>
+                    </a>
+
+                    <a href="https://www.insst.es/" target="_blank" rel="noopener noreferrer" class="source-card">
+                        <span class="source-org">Instituto Nacional de Seguridad y Salud en el Trabajo (INSST)</span>
+                        <p>Notas Técnicas de Prevención (NTP), Guías de Pantallas de Visualización de Datos (PVD) y
+                            primeros auxilios en la empresa.</p>
+                        <span class="source-url">insst.es ↗</span>
+                    </a>
+
+                    <a href="https://www.cercp.org/" target="_blank" rel="noopener noreferrer" class="source-card">
+                        <span class="source-org">Consejo Español de Resucitación Cardiopulmonar (CERCP)</span>
+                        <p>Protocolos nacionales de Soporte Vital Básico y uso de Desfibriladores Externos Automatizados
+                            (DEA).</p>
+                        <span class="source-url">cercp.org ↗</span>
+                    </a>
+
+                    <a href="https://www.erc.edu/" target="_blank" rel="noopener noreferrer" class="source-card">
+                        <span class="source-org">European Resuscitation Council (ERC)</span>
+                        <p>Recomendaciones europeas vigentes de Resucitación Cardiopulmonar (ERC Guidelines 2025).</p>
+                        <span class="source-url">erc.edu ↗</span>
+                    </a>
+
+                    <a href="https://www.juntadeandalucia.es/organismos/presidenciainteriordialogosocialysimplificacionadministrativa/areas/emergencias-112.html"
+                        target="_blank" rel="noopener noreferrer" class="source-card">
+                        <span class="source-org">Emergencias 112 Andalucía</span>
+                        <p>Consejos de autoprotección y actuación ante incendios, inundaciones y emergencias en
+                            Andalucía.</p>
+                        <span class="source-url">juntadeandalucia.es/emergencias-112 ↗</span>
+                    </a>
+
+                    <a href="https://www.proteccioncivil.es/" target="_blank" rel="noopener noreferrer"
+                        class="source-card">
+                        <span class="source-org">Dirección General de Protección Civil y Emergencias</span>
+                        <p>Planes de autoprotección, gestión del riesgo y protocolos de prevención ciudadana.</p>
+                        <span class="source-url">proteccioncivil.es ↗</span>
+                    </a>
+
+                    <a href="https://www.ign.es/" target="_blank" rel="noopener noreferrer" class="source-card">
+                        <span class="source-org">Instituto Geográfico Nacional (IGN)</span>
+                        <p>Información sísmica oficial y recomendaciones de actuación antes, durante y después de un
+                            terremoto.</p>
+                        <span class="source-url">ign.es ↗</span>
+                    </a>
+
+                    <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444" target="_blank"
+                        rel="noopener noreferrer" class="source-card">
+                        <span class="source-org">Boletín Oficial del Estado (BOE)</span>
+                        <p>Ley Orgánica 10/1995, del Código Penal (artículo 195: omisión del deber de socorro) y Ley
+                            31/1995 de PRL.</p>
+                        <span class="source-url">boe.es ↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =====================================================================
+       BOTONES FLOTANTES DE ACCESO RÁPIDO (112 Y VOLVER ARRIBA)
+       ===================================================================== -->
+    <div class="floating-controls" aria-label="Accesos rápidos">
+        <a href="tel:112" class="fab fab--112" aria-label="Llamar de urgencia al 112" title="Llamar al 112">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path
+                    d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z" />
+            </svg>
+            <span>112</span>
+        </a>
+        <a href="#inicio" class="fab fab--top" aria-label="Volver al inicio de la página" title="Volver arriba">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <path d="M18 15l-6-6-6 6" />
+            </svg>
+        </a>
+    </div>
+
+    <!-- =====================================================================
+       9. PIE DE PÁGINA INSTITUCIONAL Y ACADÉMICO
+       ===================================================================== -->
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__info">
+                <h3>Manual de Primeros Auxilios</h3>
+                <p><strong>Asignatura:</strong> Itinerario Personal para la Empleabilidad I (IPE I)</p>
+                <p><strong>Ciclo Formativo:</strong> 1.º de Desarrollo de Aplicaciones Web (DAW)</p>
+                <p><strong>Centro Educativo:</strong> IES Mar de Alborán (Estepona, Málaga)</p>
+                <p><strong>Curso Académico:</strong> 2026/2027</p>
+            </div>
+
+            <div class="footer__authors">
+                <h4>Autoría y Supervisión</h4>
+                <p><strong>Autores del proyecto:</strong> Pablo Gutiérrez Moreno y Víctor Delaune López</p>
+                <p><strong>Docente:</strong> José Jaime Artillo Fernández</p>
+                <div class="footer__disclaimer">
+                    <strong>Aviso importante:</strong> Este manual tiene una finalidad exclusivamente educativa y
+                    divulgativa dentro del módulo de IPE I. En ningún caso sustituye la formación práctica acreditada ni
+                    la atención sanitaria profesional de los servicios de emergencia (<strong>112</strong>).
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
